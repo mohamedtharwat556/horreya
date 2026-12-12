@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0e0b07; --bg-2:#171008;
@@ -26,7 +26,7 @@
     overflow-x:hidden;
   }
   body.locked{overflow:hidden;height:100svh}
-  h1,h2,h3{font-family:'Cairo','Tajawal',sans-serif;font-weight:700;line-height:1.5}
+  h1,h2,h3{font-family:'Tajawal',sans-serif;font-weight:700;line-height:1.5}
 
   #sky{position:fixed;inset:0;z-index:0;pointer-events:none}
   .glow-bg{
@@ -49,7 +49,7 @@
   .intro-inner{width:100%;max-width:430px;display:flex;flex-direction:column;align-items:center}
   .pre{font-size:13px;letter-spacing:.28em;color:#b8a684;opacity:0;animation:fadeUp 1.1s .15s ease forwards}
   #introName{
-    font-family:'Cairo',sans-serif;font-weight:800;
+    font-family:'Tajawal',sans-serif;font-weight:800;
     font-size:clamp(62px,22vw,104px);line-height:1.2;margin-top:8px;
     background:linear-gradient(165deg,#fffaf0 0%,#f6e3ba 40%,#e3c07a 70%,#c9922f 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -91,7 +91,7 @@
   .hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 20px 52px}
   .hero .kicker{font-size:13px;letter-spacing:.26em;color:#bfa87f}
   .hero h1{
-    font-family:'Cairo',sans-serif;font-weight:800;margin-top:12px;
+    font-family:'Tajawal',sans-serif;font-weight:800;margin-top:12px;
     font-size:clamp(50px,16vw,80px);line-height:1.15;
     background:linear-gradient(165deg,#fffaf0,#f6e3ba 50%,#e3c07a);
     -webkit-background-clip:text;background-clip:text;color:transparent;
@@ -100,7 +100,7 @@
   .hero .sub{margin-top:10px;font-size:19px;color:#ecdfc6}
   .counter{margin-top:34px}
   .counter .num{
-    font-family:'Cairo',sans-serif;font-weight:800;font-size:clamp(54px,16vw,84px);line-height:1.05;
+    font-family:'Tajawal',sans-serif;font-weight:800;font-size:clamp(54px,16vw,84px);line-height:1.05;
     color:#f6e3ba;font-variant-numeric:tabular-nums;
     text-shadow:0 0 36px rgba(201,146,47,.5);
   }
@@ -148,7 +148,7 @@
   .letter .paper{position:relative;font-size:20px;line-height:2.35;color:#fdf8ee;min-height:8em}
   .letter .paper .cur{display:inline-block;width:2px;height:1.05em;background:#e3c07a;vertical-align:-3px;animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
-  .letter .sig{margin-top:20px;text-align:left;font-family:'Cairo',sans-serif;font-size:17px;color:#e3c07a}
+  .letter .sig{margin-top:20px;text-align:left;font-family:'Tajawal',sans-serif;font-size:17px;color:#e3c07a}
 
   footer{text-align:center;padding:44px 20px calc(env(safe-area-inset-bottom,0px) + 56px);color:#9d8f76;font-size:14px;line-height:2}
   footer .big{font-size:24px;margin-bottom:10px;filter:drop-shadow(0 0 16px rgba(227,192,122,.5))}
@@ -166,10 +166,10 @@
   #banner .av{
     width:36px;height:36px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
     background:linear-gradient(150deg,#e3c07a,#a9772225);background:linear-gradient(150deg,#e3c07a,#a97722);
-    color:#241704;font-family:'Cairo',sans-serif;font-size:16px;font-weight:800;
+    color:#241704;font-family:'Tajawal',sans-serif;font-size:16px;font-weight:800;
   }
   #banner .tx{flex:1;min-width:0;text-align:right}
-  #banner .t1{font-size:14px;font-weight:700;color:#fff;font-family:'Cairo',sans-serif}
+  #banner .t1{font-size:14px;font-weight:700;color:#fff;font-family:'Tajawal',sans-serif}
   #banner .t2{font-size:13.5px;color:#cdbc9c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
   #musicBtn{
@@ -422,7 +422,7 @@ $$('.shot').forEach(shot => {
     ctx.globalAlpha = 1;
     ctx.textAlign = 'center';
     ctx.fillStyle = 'rgba(255,250,240,.95)';
-    ctx.font = '700 21px Cairo, Tajawal, sans-serif';
+    ctx.font = '700 21px Tajawal, sans-serif';
     ctx.fillText('خرمش هنا', w / 2, h / 2 - 4);
     ctx.font = '400 14px Tajawal, sans-serif';
     ctx.fillStyle = 'rgba(246,227,186,.8)';
