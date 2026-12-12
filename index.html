@@ -10,7 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%E2%9D%A4%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0e0b07; --bg-2:#171008;
@@ -22,7 +22,7 @@
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{
     font-family:'Tajawal','Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
-    background:var(--bg); color:var(--text); line-height:2.05; font-size:18.5px;
+    background:var(--bg); color:var(--text); line-height:1.95; font-size:19px;
     overflow-x:hidden;
   }
   body.locked{overflow:hidden;height:100svh}
@@ -105,13 +105,13 @@
     text-shadow:0 0 36px rgba(201,146,47,.5);
   }
   .counter .lbl{margin-top:8px;font-size:17px;color:#e0d2b4}
-  .counter .since{margin-top:6px;font-size:14.5px;color:#a89a80}
+  .counter .since{margin-top:6px;font-size:15px;color:#bdae94}
   .scroll-hint{margin-top:38px;font-size:14px;color:#9d8f76;animation:pulse 2.6s ease-in-out infinite}
   @keyframes pulse{0%,100%{opacity:.4}50%{opacity:.95}}
 
   .eyebrow{font-size:12.5px;letter-spacing:.24em;color:#bfa87f;text-align:center;margin-bottom:12px}
   h2.sec{font-size:clamp(24px,6.6vw,31px);color:#fff;text-align:center;margin-bottom:10px}
-  p.sub{font-size:15.5px;color:#b3a68d;text-align:center;margin-bottom:28px}
+  p.sub{font-size:16px;color:#cdbfa4;text-align:center;margin-bottom:28px}
 
   .card{
     background:var(--card);border:1px solid var(--line);border-radius:24px;
@@ -131,7 +131,7 @@
   .scratch-wrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
   .scratch-wrap.revealed canvas{transition:opacity .9s ease;opacity:0;pointer-events:none}
   .shot .cap{
-    font-size:18px;line-height:2;color:#f0d9a8;
+    font-size:19px;line-height:1.95;color:#f8e9c8;
     margin-top:18px;padding:0 6px;text-align:center;
     opacity:0;transform:translateY(10px);transition:opacity .9s ease,transform .9s ease;
   }
@@ -145,7 +145,7 @@
     background:radial-gradient(50% 50% at 50% 50%,rgba(201,146,47,.22),transparent 70%);
     pointer-events:none;
   }
-  .letter .paper{position:relative;font-size:20px;line-height:2.35;color:#fdf8ee;min-height:8em}
+  .letter .paper{position:relative;font-size:21.5px;line-height:1.95;color:#ffffff;min-height:8em}
   .letter .paper .cur{display:inline-block;width:2px;height:1.05em;background:#e3c07a;vertical-align:-3px;animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
   .letter .sig{margin-top:20px;text-align:left;font-family:'Tajawal',sans-serif;font-size:17px;color:#e3c07a}
@@ -184,6 +184,22 @@
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
   .reveal.on{opacity:1;transform:none}
 
+  /* ---------- إطار ذهبي ---------- */
+  #frame{position:fixed;inset:10px;border:1px solid rgba(227,192,122,.22);border-radius:20px;z-index:60;pointer-events:none}
+
+  /* ---------- اقتباسات كلاسيكية ---------- */
+  .quote{text-align:center;padding:30px 6px 6px}
+  .quote .q{
+    font-family:'Amiri',serif;font-weight:700;
+    font-size:clamp(27px,7.8vw,35px);line-height:1.95;color:#f8e9c8;
+    text-shadow:0 0 28px rgba(201,146,47,.28);
+  }
+  .quote .div{width:74px;height:1px;margin:20px auto 0;position:relative;
+    background:linear-gradient(90deg,transparent,#e3c07a,transparent)}
+  .quote .div:after{content:"";position:absolute;left:50%;top:-3px;width:6px;height:6px;border-radius:50%;
+    background:#e3c07a;transform:translateX(-50%);box-shadow:0 0 12px rgba(227,192,122,.85)}
+  .quote .who{margin-top:14px;font-size:15.5px;color:#c9b696}
+
   @media (prefers-reduced-motion:reduce){
     .reveal,.shot .cap{opacity:1;transform:none;transition:none}
     #introName{animation:none;opacity:1;transform:none;filter:none}
@@ -194,6 +210,7 @@
 <body class="locked">
 
 <div class="glow-bg"></div>
+<div id="frame" aria-hidden="true"></div>
 <canvas id="sky" aria-hidden="true"></canvas>
 
 <!-- ============ الافتتاحية ============ -->
@@ -241,7 +258,15 @@
   </section>
 
   <div class="wrap">
-    <section style="padding-top:6px">
+    <section style="padding:40px 0 0">
+      <div class="quote reveal">
+        <div class="q">«أنت عمري.. اللي ابتدا بنورك»</div>
+        <div class="div"></div>
+        <div class="who">أم كلثوم</div>
+      </div>
+    </section>
+
+    <section style="padding-top:34px">
       <div class="eyebrow">صورتك</div>
       <h2 class="sec">الصورة اللي بحبها</h2>
       <p class="sub">خرمش عليها بإيدك…</p>
@@ -256,11 +281,35 @@
       </div>
     </section>
 
+    <section style="padding:34px 0 10px">
+      <div class="quote reveal">
+        <div class="q">«أهواك.. ولو غيرك حبيبي»</div>
+        <div class="div"></div>
+        <div class="who">عبد الحليم حافظ</div>
+      </div>
+    </section>
+
     <section style="padding-top:0">
       <div class="card letter reveal">
         <div class="eyebrow">كلمة مني</div>
         <div class="paper" id="typewriter"></div>
         <div class="sig">— حورية</div>
+      </div>
+    </section>
+
+    <section style="padding:40px 0 0">
+      <div class="quote reveal">
+        <div class="q">«النور مكانه في القلوب»</div>
+        <div class="div"></div>
+        <div class="who">أم كلثوم</div>
+      </div>
+    </section>
+
+    <section style="padding:26px 0 0">
+      <div class="quote reveal">
+        <div class="q">«بأحبك.. وأنا مالي»</div>
+        <div class="div"></div>
+        <div class="who">شادية</div>
       </div>
     </section>
 
